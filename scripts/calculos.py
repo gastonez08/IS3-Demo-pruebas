@@ -25,7 +25,10 @@ def suma_v1(a, b):
     Returns:
         int/float: resultado de la suma
     """
-    return a + b
+    try:
+        return float(a) + float(b)
+    except (TypeError, ValueError):
+        return None
 
 ####################################################################
 # Función suma version 2.0
@@ -44,11 +47,11 @@ def suma_v2(a, b):
         int/float: resultado de la suma
     """
     try:
-        num_a = int(a)
-        num_b = int(b)
+        num_a = float(a)
+        num_b = float(b)
         return num_a + num_b
     except (TypeError, ValueError):
-        return  None
+        return None
 
 ##############################################################
 # Función suma version 3.0
